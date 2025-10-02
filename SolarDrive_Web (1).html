@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SolarDrive S.A.S</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f9f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #004d40, #00bfa5);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      max-height: 80px;
+    }
+    nav {
+      background: #00796b;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h2 {
+      color: #00796b;
+    }
+    .services, .gallery, .contact {
+      background: #ffffff;
+      margin: 20px auto;
+      border-radius: 12px;
+      padding: 20px;
+      max-width: 900px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .carousel {
+      position: relative;
+      max-width: 900px;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .carousel img {
+      width: 100%;
+      display: none;
+    }
+    .carousel img.active {
+      display: block;
+    }
+    footer {
+      background: #004d40;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .social-icons img {
+      width: 32px;
+      margin: 0 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="170e27ab-308e-4685-8c8a-21e5984c5373.png" alt="Logo SolarDrive">
+  <h1>SolarDrive S.A.S</h1>
+  <p>Energía solar para un futuro más verde</p>
+</header>
+
+<nav>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#galeria">Galería</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="nosotros" class="services">
+  <h2>Nosotros</h2>
+  <p><strong>Misión:</strong> Ofrecemos soluciones innovadoras de instalación de paneles solares de alta calidad en vehículos eléctricos, impulsando el crecimiento sostenible de nuestros clientes...</p>
+  <p><strong>Visión:</strong> Para el año 2032, soñamos con ser líderes en la industria de la energía solar...</p>
+</section>
+
+<section id="servicios" class="services">
+  <h2>Servicios</h2>
+  <p>✅ Instalación de paneles solares: Desde $145.000 hasta $1.500.000</p>
+  <p>✅ Mantenimiento: Desde $120.000 hasta $1.000.000</p>
+</section>
+
+<section id="galeria" class="gallery">
+  <h2>Galería de Imágenes</h2>
+  <img src="d7fb7f9e-ae3c-4543-af97-c48c5691c709.png" alt="Panel Solar">
+  <img src="4dc51f4f-3bbd-4196-9a05-681217fc5213.png" alt="Vehículo Solar">
+  <img src="c6fb3e9d-fdc2-48cd-836f-37864684ee1e.png" alt="Energía Solar">
+</section>
+
+<section id="publicidad" class="gallery">
+  <h2>Anuncios Publicitarios</h2>
+  <div class="carousel">
+    <img src="https://drive.google.com/uc?export=view&id=1twoAZfUpRg8SYvDHj7cYpv26JCHYX9Cc" class="active" alt="Publicidad 1">
+    <img src="https://drive.google.com/uc?export=view&id=1RyZ9dPTuRWPRbvn0osE3O72wE9yf7p4e" alt="Publicidad 2">
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <h2>Contacto</h2>
+  <p>📞 Teléfono / WhatsApp: +57 30054787234</p>
+  <p>📍 Dirección: Cl. 38A Sur #34d-51, Centro Mayor, Bogotá DC</p>
+  <div class="social-icons">
+    <a href="https://facebook.com/Solardrive_2025"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+    <a href="https://instagram.com/Solardrive_2025"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 SolarDrive S.A.S - Todos los derechos reservados</p>
+</footer>
+
+<script>
+  let currentIndex = 0;
+  const images = document.querySelectorAll('.carousel img');
+
+  function showNextImage() {
+    images[currentIndex].classList.remove('active');
+    currentIndex = (currentIndex + 1) % images.length;
+    images[currentIndex].classList.add('active');
+  }
+
+  setInterval(showNextImage, 3000);
+</script>
+
+</body>
+</html>
